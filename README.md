@@ -29,7 +29,7 @@ Je ne code pas seulement pour construire, mais pour **comprendre**. Mon approche
 *   🔭 **État actuel :** Exploration des systèmes complexes dans le silence.
 *   🕯️ **Atmosphère :** Néons, espaces gigantesques, Tokyo Night.
 *   🧠 **Philosophie :** Le code est absolu, mais chaque approche révèle sa nuance.
-*   ⚡ **Easter Egg :** `↑↑↓↓←→←→BA` (Unlock hidden logic).
+*   🕹️ **Easter Egg :** `↑↑↓↓←→←→BA` (Unlock hidden logic) [.](https://jonathangleyze.fr)
 
 ---
 
